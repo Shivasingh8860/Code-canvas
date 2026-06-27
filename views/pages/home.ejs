@@ -1,0 +1,570 @@
+<!-- Interactive Background Particle Canvas -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- Scroll to Top Button -->
+<button id="scroll-to-top" class="scroll-to-top-btn" aria-label="Scroll to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- 1. FULL-SCREEN HERO SECTION -->
+<section class="hero-section" id="hero">
+  <div class="container hero-container-grid">
+    <!-- Hero Left: Content -->
+    <div class="hero-left-content">
+      <div class="hero-badge animate-badge">
+        <span class="badge-dot"></span>
+        <span class="badge-text">NOW ACCEPTING PROJECTS FOR Q3 2026</span>
+      </div>
+      
+      <h1 class="hero-title">
+        We Code the <br>
+        <span class="text-gradient">Futuristic</span><br>
+        Digital Landscapes.
+      </h1>
+      
+      <p class="hero-subtitle">
+        An elite design and engineering studio crafting immersive interfaces, intelligent neural backends, and bulletproof decentralized networks.
+      </p>
+      
+      <div class="hero-cta-group">
+        <a href="#contact" class="btn btn-primary-glow">
+          Launch Project <i class="fa-solid fa-arrow-trend-up"></i>
+        </a>
+        <a href="#projects" class="btn btn-secondary-outline">
+          View Portfolio <i class="fa-solid fa-eye"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Hero Right: Interactive Floating Tech Cards -->
+    <div class="hero-right-visual">
+      <div class="floating-cards-container">
+        <!-- Card 1: AI Engine status -->
+        <div class="floating-card tech-card-1" id="tech-card-1">
+          <div class="tech-card-glow"></div>
+          <div class="tech-card-header">
+            <span class="tech-icon"><i class="fa-solid fa-brain"></i></span>
+            <span class="tech-label">AI Neural Agent</span>
+          </div>
+          <div class="tech-metric">Active Node: Core-7</div>
+          <div class="tech-chart">
+            <span class="bar bar-1"></span>
+            <span class="bar bar-2"></span>
+            <span class="bar bar-3"></span>
+            <span class="bar bar-4"></span>
+          </div>
+        </div>
+
+        <!-- Card 2: Rendering performance -->
+        <div class="floating-card tech-card-2" id="tech-card-2">
+          <div class="tech-card-glow"></div>
+          <div class="tech-card-header">
+            <span class="tech-icon text-cyan"><i class="fa-solid fa-cubes"></i></span>
+            <span class="tech-label">WebGL Renderer</span>
+          </div>
+          <div class="tech-metric">120 FPS <span class="indicator-green"></span></div>
+          <div class="tech-chart-radial">
+            <svg class="radial-svg" viewBox="0 0 36 36">
+              <path class="radial-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+              <path class="radial-stroke" stroke-dasharray="85, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Card 3: Blockchain Audit -->
+        <div class="floating-card tech-card-3" id="tech-card-3">
+          <div class="tech-card-glow"></div>
+          <div class="tech-card-header">
+            <span class="tech-icon text-purple"><i class="fa-solid fa-shield-halved"></i></span>
+            <span class="tech-label">Web3 Vault</span>
+          </div>
+          <div class="tech-metric">Audit Score: 100%</div>
+          <div class="tech-footer-msg"><i class="fa-solid fa-lock"></i> Gas Optimized</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Decorative Mouse Scroll Indicator -->
+  <div class="scroll-indicator">
+    <span class="mouse-wheel"></span>
+  </div>
+</section>
+
+<!-- 2. STATISTICS SECTION -->
+<section class="stats-section" id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="stat-glow"></div>
+        <span class="stat-number" data-target="99">0%</span>
+        <span class="stat-label">Client Retention</span>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="stat-glow"></div>
+        <span class="stat-number" data-target="150">0+</span>
+        <span class="stat-label">Deployments Completed</span>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="stat-glow"></div>
+        <span class="stat-number" data-target="12">0M+</span>
+        <span class="stat-label">Lines of Code Written</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SERVICES SECTION -->
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <h2 class="section-title">Core Capabilities</h2>
+      <p class="section-subtitle">Forging architectural software that integrates speed, aesthetics, and unmatched reliability.</p>
+    </div>
+
+    <div class="services-grid">
+      <!-- Service Card 1 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-glow-border"></div>
+        <div class="service-icon"><i class="fa-solid fa-cubes"></i></div>
+        <h3 class="service-title">Immersive Web Design</h3>
+        <p class="service-desc">Ultra-responsive, rich CSS3 layout architectures, featuring WebGL 3D layers and micro-animation systems.</p>
+      </div>
+
+      <!-- Service Card 2 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-glow-border"></div>
+        <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+        <h3 class="service-title">AI Integration</h3>
+        <p class="service-desc">Connecting Large Language Models, custom embeddings, vector DBs, and autonomous agents directly to your apps.</p>
+      </div>
+
+      <!-- Service Card 3 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="service-glow-border"></div>
+        <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <h3 class="service-title">Bulletproof Backends</h3>
+        <p class="service-desc">Robust enterprise-grade microservices built with Node.js and Express, connected to secure NoSQL data clusters.</p>
+      </div>
+
+      <!-- Service Card 4 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="service-glow-border"></div>
+        <div class="service-icon"><i class="fa-solid fa-network-wired"></i></div>
+        <h3 class="service-title">Web3 & Blockchain</h3>
+        <p class="service-desc">Gas-optimized smart contracts, secure token vaults, and custom dApp integrations on major EVM layers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. WHY CHOOSE US SECTION -->
+<section class="why-choose-section" id="why-choose">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <h2 class="section-title">Why Partners Choose Us</h2>
+      <p class="section-subtitle">We develop engineering standards that scale and design languages that define categories.</p>
+    </div>
+
+    <div class="why-choose-grid">
+      <!-- Feature 1: Hyper Performance -->
+      <div class="why-card" data-aos="fade-right" data-aos-delay="100">
+        <div class="why-card-glow"></div>
+        <div class="why-card-icon"><i class="fa-solid fa-gauge-high"></i></div>
+        <h3 class="why-card-title">Hyper-Performance</h3>
+        <p class="why-card-desc">Our sites load under 200ms. We optimize Core Web Vitals to the absolute limit for conversions.</p>
+        <div class="why-meter-container">
+          <div class="why-meter-label"><span>PageSpeed Rating</span><span>100/100</span></div>
+          <div class="why-meter-track"><div class="why-meter-fill fill-99"></div></div>
+        </div>
+      </div>
+
+      <!-- Feature 2: Custom Design Tokens -->
+      <div class="why-card" data-aos="fade-right" data-aos-delay="200">
+        <div class="why-card-glow"></div>
+        <div class="why-card-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+        <h3 class="why-card-title">Zero Boilerplate UI</h3>
+        <p class="why-card-desc">No generic UI framework styles. Every design is built from customized typography tokens and modular grids.</p>
+        <div class="why-meter-container">
+          <div class="why-meter-label"><span>Bespoke Design Rate</span><span>100%</span></div>
+          <div class="why-meter-track"><div class="why-meter-fill fill-100"></div></div>
+        </div>
+      </div>
+
+      <!-- Feature 3: Deep AI Pipelines -->
+      <div class="why-card" data-aos="fade-left" data-aos-delay="100">
+        <div class="why-card-glow"></div>
+        <div class="why-card-icon"><i class="fa-solid fa-microchip"></i></div>
+        <h3 class="why-card-title">AI & Agentic Mastery</h3>
+        <p class="why-card-desc">We connect RAG embeddings, vector databases, and semantic models into Node backends securely.</p>
+        <div class="why-meter-container">
+          <div class="why-meter-label"><span>Operational Efficiency</span><span>+75%</span></div>
+          <div class="why-meter-track"><div class="why-meter-fill fill-95"></div></div>
+        </div>
+      </div>
+
+      <!-- Feature 4: Decentralized Security -->
+      <div class="why-card" data-aos="fade-left" data-aos-delay="200">
+        <div class="why-card-glow"></div>
+        <div class="why-card-icon"><i class="fa-solid fa-vault"></i></div>
+        <h3 class="why-card-title">Audited Security</h3>
+        <p class="why-card-desc">We write secure backend APIs using Helmet, standard sanitization libraries, and verified EVM Smart Contracts.</p>
+        <div class="why-meter-container">
+          <div class="why-meter-label"><span>Vulnerability Rate</span><span>0%</span></div>
+          <div class="why-meter-track"><div class="why-meter-fill fill-0"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. PROCESS TIMELINE SECTION -->
+<section class="timeline-section" id="process">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <h2 class="section-title">Our Project Timeline</h2>
+      <p class="section-subtitle">How we transition your digital vision from planning parameters to hyper-scale deployment.</p>
+    </div>
+
+    <div class="timeline-wrapper">
+      <div class="timeline-line">
+        <div class="timeline-progress-bar" id="timeline-progress-bar"></div>
+      </div>
+      
+      <!-- Phase 1 -->
+      <div class="timeline-item timeline-left" data-aos="fade-right">
+        <div class="timeline-marker"><span class="marker-glow"></span>1</div>
+        <div class="timeline-content-card">
+          <div class="timeline-phase">PHASE 01</div>
+          <h3 class="timeline-card-title">Discovery & System Architecture</h3>
+          <p class="timeline-card-desc">
+            We hold technical briefs to define the database schema, scope route endpoints, outline structural tokens, and align project goals.
+          </p>
+          <div class="timeline-tags">
+            <span class="t-tag">System Blueprints</span>
+            <span class="t-tag">Schema Design</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 2 -->
+      <div class="timeline-item timeline-right" data-aos="fade-left">
+        <div class="timeline-marker"><span class="marker-glow"></span>2</div>
+        <div class="timeline-content-card">
+          <div class="timeline-phase">PHASE 02</div>
+          <h3 class="timeline-card-title">High-Fidelity Interface Crafting</h3>
+          <p class="timeline-card-desc">
+            We map custom styling systems using HSL palettes, establish glassmorphic layouts, design responsive nav models, and configure GSAP structures.
+          </p>
+          <div class="timeline-tags">
+            <span class="t-tag">Figma Tokens</span>
+            <span class="t-tag">Interactive Prototyping</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 3 -->
+      <div class="timeline-item timeline-left" data-aos="fade-right">
+        <div class="timeline-marker"><span class="marker-glow"></span>3</div>
+        <div class="timeline-content-card">
+          <div class="timeline-phase">PHASE 03</div>
+          <h3 class="timeline-card-title">High-Velocity Engineering</h3>
+          <p class="timeline-card-desc">
+            We build modular Node/Express backends, link MongoDB database pipelines, construct MVC directories, and connect API integrations.
+          </p>
+          <div class="timeline-tags">
+            <span class="t-tag">REST APIs</span>
+            <span class="t-tag">Database Integration</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 4 -->
+      <div class="timeline-item timeline-right" data-aos="fade-left">
+        <div class="timeline-marker"><span class="marker-glow"></span>4</div>
+        <div class="timeline-content-card">
+          <div class="timeline-phase">PHASE 04</div>
+          <h3 class="timeline-card-title">Auditing & Scale Deployment</h3>
+          <p class="timeline-card-desc">
+            We perform security auditing, run load/stress scripts, optimize SEO metadata, setup favicons, and push builds to target hosting.
+          </p>
+          <div class="timeline-tags">
+            <span class="t-tag">Security Scans</span>
+            <span class="t-tag">CI/CD Deploy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. PORTFOLIO PREVIEW SECTION -->
+<section class="portfolio-section" id="projects">
+  <div class="container">
+    <div class="section-header">
+      <div class="header-left" data-aos="fade-right">
+        <h2 class="section-title">Selected Case Studies</h2>
+        <p class="section-subtitle">Real-world examples of our visual craftsmanship and engineering standards.</p>
+      </div>
+      <div class="header-right" data-aos="fade-left">
+        <a href="#" class="btn-text-glow">View all work <i class="fa-solid fa-arrow-right-long"></i></a>
+      </div>
+    </div>
+
+    <!-- Dynamic Category Filter Tabs -->
+    <div class="portfolio-filters" data-aos="fade-up">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="Web Design">Web Design</button>
+      <button class="filter-btn" data-filter="AI & Machine Learning">AI Integration</button>
+      <button class="filter-btn" data-filter="Blockchain">Blockchain</button>
+    </div>
+
+    <div class="portfolio-grid" id="portfolio-grid">
+      <% if (typeof projects !== 'undefined' && projects.length > 0) { %>
+        <% projects.forEach((project, idx) => { %>
+          <div class="project-card" data-category="<%= project.category %>" data-aos="fade-up" data-aos-delay="<%= (idx+1)*100 %>">
+            <div class="project-image-wrapper">
+              <img src="<%= project.image %>" alt="<%= project.title %>" class="project-image" loading="lazy">
+              <div class="project-overlay">
+                <a href="<%= project.link %>" class="project-link-btn" aria-label="View Project Details">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category"><%= project.category %></span>
+              </div>
+              <h3 class="project-title"><%= project.title %></h3>
+              <p class="project-desc"><%= project.description %></p>
+              <div class="project-tags">
+                <% project.tags.forEach(tag => { %>
+                  <span class="project-tag">#<%= tag %></span>
+                <% }) %>
+              </div>
+            </div>
+          </div>
+        <% }) %>
+      <% } else { %>
+        <p class="no-projects text-center">No projects found. Check database connection or configuration.</p>
+      <% } %>
+    </div>
+  </div>
+</section>
+
+<!-- 7. TESTIMONIALS SECTION -->
+<section class="testimonials-section" id="testimonials">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <h2 class="section-title">What Founders Say</h2>
+      <p class="section-subtitle">Read feedback from our enterprise partners and high-growth start-ups.</p>
+    </div>
+
+    <!-- Slider Frame -->
+    <div class="testimonials-slider-container" data-aos="zoom-in">
+      <div class="testimonials-slider" id="testimonial-slider">
+        <!-- Slide 1 -->
+        <div class="testimonial-slide active">
+          <div class="testimonial-rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "CodeCanvas built our core SaaS platform in record time. Their design aesthetics are light years ahead of typical template builds, and the application performance is phenomenal."
+          </p>
+          <div class="testimonial-author">
+            <img class="author-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80" alt="Marcus Vance" loading="lazy">
+            <div class="author-info">
+              <h4 class="author-name">Marcus Vance</h4>
+              <p class="author-meta">CTO, Aether Finance</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "The artificial intelligence pipeline they developed has automated 75% of our customer operations. The Express backend integrates beautifully and runs with absolute security bounds."
+          </p>
+          <div class="testimonial-author">
+            <img class="author-avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80" alt="Elena Rostova" loading="lazy">
+            <div class="author-info">
+              <h4 class="author-name">Elena Rostova</h4>
+              <p class="author-meta">CEO, NeuroFlow</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="testimonial-slide">
+          <div class="testimonial-rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "Absolute engineering standards, transparent development logs, and robust code. Their gas-optimized Web3 wallet integration works perfectly under heavy load spikes."
+          </p>
+          <div class="testimonial-author">
+            <img class="author-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&h=150&q=80" alt="DevX" loading="lazy">
+            <div class="author-info">
+              <h4 class="author-name">DevX</h4>
+              <p class="author-meta">Core Lead, SolSphere Web3</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Controllers -->
+      <div class="slider-controls">
+        <button class="slider-arrow prev" id="slider-prev" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="slider-dots" id="slider-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+        <button class="slider-arrow next" id="slider-next" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. FAQ ACCORDION SECTION -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <h2 class="section-title">Frequently Solved Queries</h2>
+      <p class="section-subtitle">Clear technical details about our delivery models and development operations.</p>
+    </div>
+
+    <div class="faq-accordion-container" data-aos="fade-up">
+      <!-- FAQ 1 -->
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-question">What technology stack does CodeCanvas specialize in?</span>
+          <span class="faq-icon-wrapper"><i class="fa-solid fa-plus"></i></span>
+        </button>
+        <div class="faq-panel">
+          <div class="faq-content">
+            <p>We are experts in Node.js, Express, React/Next.js, Tailwind CSS, MongoDB, PostgreSQL, Solidity, and Python-based machine learning pipelines. We select the best performance framework based on your project goals.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-question">How long does a standard enterprise project take?</span>
+          <span class="faq-icon-wrapper"><i class="fa-solid fa-plus"></i></span>
+        </button>
+        <div class="faq-panel">
+          <div class="faq-content">
+            <p>Typical MVPs take 4 to 6 weeks, while complex AI model training integrations or decentralized EVM protocols take 8 to 12 weeks. We map detailed milestones before coding.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-question">Do you provide post-deployment support?</span>
+          <span class="faq-icon-wrapper"><i class="fa-solid fa-plus"></i></span>
+        </button>
+        <div class="faq-panel">
+          <div class="faq-content">
+            <p>Yes, we offer ongoing SLA maintenance, performance monitoring, security patches, database optimizations, and cloud scaling support so that your systems remain 100% operational.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-question">How does the database fallback system work?</span>
+          <span class="faq-icon-wrapper"><i class="fa-solid fa-plus"></i></span>
+        </button>
+        <div class="faq-panel">
+          <div class="faq-content">
+            <p>Our applications are designed with resilient fallback logic. If MongoDB goes offline or becomes unseeded, our Express router catches the timeout and renders local, high-fidelity cached templates to avoid client disruptions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. PREMIUM NEWSLETTER CARD SECTION -->
+<section class="newsletter-section" id="newsletter">
+  <div class="container">
+    <div class="newsletter-card-glow" data-aos="zoom-in">
+      <div class="news-glow-orb"></div>
+      <div class="newsletter-card-content">
+        <div class="news-icon"><i class="fa-regular fa-paper-plane animate-pulse"></i></div>
+        <h2 class="news-title">Receive Code Breakthroughs</h2>
+        <p class="news-desc">
+          Subscribe to our tech digest. We send performance benchmarks, design systems research, and code analyses twice a month. Zero spam.
+        </p>
+        
+        <form class="newsletter-form-center" onsubmit="event.preventDefault(); alert('Subscribed to CodeCanvas Newsletter!');">
+          <div class="newsletter-input-group">
+            <input type="email" placeholder="Enter your business email" required class="input-glow">
+            <button type="submit" class="btn btn-primary-glow">
+              Subscribe <i class="fa-solid fa-bell"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. CONTACT / CTA SECTION -->
+<section class="contact-section" id="contact">
+  <div class="container contact-container">
+    <div class="contact-card-glow" data-aos="fade-up">
+      <div class="contact-glow-orb-1"></div>
+      <div class="contact-glow-orb-2"></div>
+      
+      <div class="contact-card-content">
+        <h2 class="contact-title">Ready to launch your digital landscape?</h2>
+        <p class="contact-desc">
+          Get in touch with our design engineers. We will analyze your system requirements and draft a custom technical blueprint for your application.
+        </p>
+        
+        <form class="contact-form" id="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully! We will connect with you shortly.');">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" placeholder="John Doe" required class="input-glow">
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" placeholder="john@example.com" required class="input-glow">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Project Brief</label>
+            <textarea id="contact-message" rows="4" placeholder="Briefly describe your project objectives and budget scope" required class="input-glow"></textarea>
+          </div>
+          <div class="form-action text-center">
+            <button type="submit" class="btn btn-primary-glow btn-lg">
+              Send Message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
